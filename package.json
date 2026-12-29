@@ -1,0 +1,21 @@
+{
+  "name": "code-data-serves-them-right-aaronearlvaldezabas",
+  "version": "1.0.0",
+  "description": "code & data - chapter js - 2nd excercise",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/AaronEarlValdezAbas/serves-them-right.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/AaronEarlValdezAbas/serves-them-right/issues"
+  },
+  "homepage": "https://github.com/AaronEarlValdezAbas/serves-them-right#readme"
+}
