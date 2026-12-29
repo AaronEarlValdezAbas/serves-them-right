@@ -15,20 +15,20 @@ let posts = [];
 retrievingPosts();
 
 async function retrievingPosts() {
-    const response = await fetch(API_URL);
-    const data = await response.json();
+  const response = await fetch(API_URL);
+  const data = await response.json();
 
-    posts = data;
+  posts = data;
 };
 
 app.get("/", (req, res) => {
-    res.send("Hello World");
-})
+  res.send("Hello World");
+});
 
-app.listen(port, () =>{
-    console.log(`Your app is listening on port ${port}`);
-})
+app.listen(port, () => {
+  console.log(`Your app is listening on port ${port}`);
+});
 
 app.get("/posts", (req, res) => {
-    res.send(posts);
-})
+  res.send(posts);
+});
